@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - Cocktail Night</title>
+  <style>
+    :root {
+      --bg: #F2F7F5;
+      --card: #FFFFFF;
+      --primary: #1A2D28;
+      --secondary: #7A8E86;
+      --accent: #7CB5A5;
+      --accent-dark: #2E7D6F;
+      --accent-light: #E0F0EA;
+      --border: #D8E8E2;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--primary);
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+
+    .back {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 48px 0 32px;
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-size: 15px; font-weight: 500;
+    }
+    .back:hover { text-decoration: underline; }
+    .back svg { width: 16px; height: 16px; }
+
+    .page-header { margin-bottom: 32px; }
+    .page-header h1 {
+      font-size: 32px; font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .page-header p {
+      font-size: 16px; color: var(--secondary);
+      line-height: 1.6;
+    }
+
+    .content {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      margin-bottom: 24px;
+    }
+
+    /* Contact card */
+    .contact-method {
+      display: flex; align-items: flex-start; gap: 16px;
+      padding: 20px 0;
+    }
+    .contact-method + .contact-method {
+      border-top: 1px solid var(--border);
+    }
+    .contact-icon {
+      width: 44px; height: 44px;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-icon svg { width: 22px; height: 22px; color: var(--accent-dark); }
+    .contact-info h3 {
+      font-size: 16px; font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .contact-info p {
+      font-size: 14px; color: var(--secondary);
+      line-height: 1.5;
+    }
+    .contact-info a {
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .contact-info a:hover { text-decoration: underline; }
+
+    /* FAQ */
+    .faq-item { padding: 20px 0; }
+    .faq-item + .faq-item { border-top: 1px solid var(--border); }
+    .faq-item h3 {
+      font-size: 15px; font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .faq-item p {
+      font-size: 14px; line-height: 1.7;
+      color: var(--secondary);
+    }
+
+    .section-label {
+      font-size: 12px; font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent-dark);
+      margin-bottom: 4px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 0 48px;
+      color: var(--secondary);
+      font-size: 13px;
+    }
+
+    @media (max-width: 520px) {
+      .page-header h1 { font-size: 26px; }
+      .content { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"/></svg>
+      Back
+    </a>
+
+    <div class="page-header">
+      <h1>Support</h1>
+      <p>Have a question, found a bug, or want to suggest a feature? We'd love to hear from you.</p>
+    </div>
+
+    <div class="content">
+      <p class="section-label">Get in Touch</p>
+
+      <div class="contact-method">
+        <div class="contact-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
+        </div>
+        <div class="contact-info">
+          <h3>Email</h3>
+          <p>For bug reports, feature requests, or general inquiries:</p>
+          <a href="mailto:cocktailnight.app@gmail.com">cocktailnight.app@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-method">
+        <div class="contact-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+        </div>
+        <div class="contact-info">
+          <h3>Response Time</h3>
+          <p>We typically respond within 48 hours. Thank you for your patience.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="content">
+      <p class="section-label">Frequently Asked Questions</p>
+
+      <div class="faq-item">
+        <h3>Where is my data stored?</h3>
+        <p>All your cocktail entries, photos, and settings are stored locally on your device. Nothing is uploaded to any server.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I delete my data?</h3>
+        <p>You can delete individual entries by swiping left on them. To remove all data, simply delete the app from your device.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I transfer my data to a new device?</h3>
+        <p>Your data will transfer automatically if you restore from an iCloud or local backup when setting up your new device.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I share a cocktail card?</h3>
+        <p>Open a cocktail's detail page and tap the share icon in the top right. You can preview the card, save it to your photo album, or share it directly with friends.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What does "Remove Watermark" do?</h3>
+        <p>When enabled in Settings, the "CocktailNight" branding is removed from generated share cards, giving you a cleaner image.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Cocktail Night. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

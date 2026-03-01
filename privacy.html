@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Cocktail Night</title>
+  <style>
+    :root {
+      --bg: #F2F7F5;
+      --card: #FFFFFF;
+      --primary: #1A2D28;
+      --secondary: #7A8E86;
+      --accent: #7CB5A5;
+      --accent-dark: #2E7D6F;
+      --accent-light: #E0F0EA;
+      --border: #D8E8E2;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+      background: var(--bg);
+      color: var(--primary);
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+
+    /* Back link */
+    .back {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 48px 0 32px;
+      color: var(--accent-dark);
+      text-decoration: none;
+      font-size: 15px; font-weight: 500;
+    }
+    .back:hover { text-decoration: underline; }
+    .back svg { width: 16px; height: 16px; }
+
+    /* Page header */
+    .page-header { margin-bottom: 32px; }
+    .page-header h1 {
+      font-size: 32px; font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    .page-header .meta {
+      font-size: 14px; color: var(--secondary);
+    }
+
+    /* Content card */
+    .content {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      margin-bottom: 48px;
+    }
+    .content h2 {
+      font-size: 18px; font-weight: 600;
+      margin: 28px 0 12px;
+    }
+    .content h2:first-child { margin-top: 0; }
+    .content p {
+      font-size: 15px; line-height: 1.7;
+      color: var(--primary);
+    }
+    .content p + p { margin-top: 10px; }
+    .content ul {
+      margin: 10px 0; padding-left: 20px;
+    }
+    .content li {
+      font-size: 15px; line-height: 1.7;
+      margin-bottom: 4px;
+    }
+    .content a { color: var(--accent-dark); }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 32px 0 48px;
+      color: var(--secondary);
+      font-size: 13px;
+    }
+
+    @media (max-width: 520px) {
+      .page-header h1 { font-size: 26px; }
+      .content { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"/></svg>
+      Back
+    </a>
+
+    <div class="page-header">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: February 28, 2026</p>
+    </div>
+
+    <div class="content">
+      <h2>Overview</h2>
+      <p>Cocktail Night ("the App") is designed with your privacy in mind. We believe your data belongs to you. This policy explains how the App handles your information.</p>
+
+      <h2>Data Collection</h2>
+      <p>Cocktail Night does <strong>not</strong> collect, transmit, or store any personal data on external servers. All your data stays on your device.</p>
+      <ul>
+        <li>Cocktail entries, ratings, and notes are stored locally on your device using Apple's SwiftData framework.</li>
+        <li>Custom photos you add are stored locally on your device.</li>
+        <li>Your preferences and settings are stored locally using UserDefaults.</li>
+      </ul>
+
+      <h2>No Analytics or Tracking</h2>
+      <p>The App does not use any analytics services, advertising frameworks, or tracking technologies. We do not collect usage data, device identifiers, or location information.</p>
+
+      <h2>Photo Library Access</h2>
+      <p>If you choose to save a share card to your photo album, the App will request permission to access your Photo Library. This access is used solely to save the image you requested. No photos are uploaded or transmitted anywhere.</p>
+
+      <h2>Third-Party Services</h2>
+      <p>Cocktail Night does not integrate with any third-party services that collect user data. When you use the system share sheet, the data is handled by iOS and the app you choose to share with.</p>
+
+      <h2>Data Retention</h2>
+      <p>Since all data is stored locally on your device, deleting the App will remove all associated data. There is no cloud backup managed by us.</p>
+
+      <h2>Children's Privacy</h2>
+      <p>Cocktail Night is intended for users of legal drinking age. We do not knowingly collect information from children.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+
+      <h2>Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please reach out via our <a href="support.html">support page</a>.</p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Cocktail Night. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
